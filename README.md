@@ -1,4 +1,4 @@
-### Hi, I'm Weiping Wu
+### Hi, I'm David Wu
 
 Product-minded independent builder based in Hangzhou, China.
 
